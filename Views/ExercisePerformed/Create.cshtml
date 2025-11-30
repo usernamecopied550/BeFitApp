@@ -1,5 +1,48 @@
-﻿@*
-    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
-*@
-@{
+﻿@model BeFitApp.Models.ExercisePerformed
+
+<h2>Create Exercise Performed</h2>
+
+<form asp-action="Create">
+
+    <div class="form-group">
+        <label asp-for="ExerciseTypeId"></label>
+        <select asp-for="ExerciseTypeId" asp-items="ViewBag.ExerciseTypeId" class="form-control"></select>
+        <span asp-validation-for="ExerciseTypeId" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="TrainingSessionId"></label>
+        <select asp-for="TrainingSessionId" asp-items="ViewBag.TrainingSessionId" class="form-control"></select>
+        <span asp-validation-for="TrainingSessionId" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="LoadUsed"></label>
+        <input asp-for="LoadUsed" type="number" min="1" step="0.1" class="form-control" />
+        <span asp-validation-for="LoadUsed" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Sets"></label>
+        <input asp-for="Sets" type="number" min="1" class="form-control" />
+        <span asp-validation-for="Sets" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Repetitions"></label>
+        <input asp-for="Repetitions" type="number" min="1" class="form-control" />
+        <span asp-validation-for="Repetitions" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+</form>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
 }

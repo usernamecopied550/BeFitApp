@@ -1,0 +1,18 @@
+﻿# Ignore build folders
+bin/
+obj/
+
+# Ignore Visual Studio folder
+.vs/
+
+# Ignore SQLite database files
+*.db
+*.db-wal
+*.db-shm
+
+# Ignore user-specific VS files
+*.user
+*.suo
+
+# Ignore published output
+publish/

@@ -1,33 +1,40 @@
-﻿@{
-    ViewBag.Title = "Exercises Performed";
+﻿@model IEnumerable<BeFitApp.Models.ExercisePerformed>
+
+@{
+    ViewData["Title"] = "Exercises Performed";
 }
 
 <h2>Exercises Performed</h2>
 
-<p>Track all exercises performed:</p>
+<p>
+    <a asp-action="Create" class="btn btn-primary">Add New Exercise</a>
+</p>
 
-<table>
+<table class="table">
     <thead>
         <tr>
             <th>Exercise</th>
-            <th>Date</th>
+            <th>Training Date</th>
+            <th>Load</th>
             <th>Reps</th>
             <th>Sets</th>
+            <th></th>
         </tr>
     </thead>
     <tbody>
-        @* Example static data; replace with your model later *@
-        <tr>
-            <td>Push-up</td>
-            <td>2025-11-08</td>
-            <td>15</td>
-            <td>3</td>
-        </tr>
-        <tr>
-            <td>Squat</td>
-            <td>2025-11-08</td>
-            <td>20</td>
-            <td>3</td>
-        </tr>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.ExerciseType?.Name</td>
+                <td>@item.TrainingSession?.StartTime.ToShortDateString()</td>
+                <td>@item.LoadUsed</td>
+                <td>@item.Repetitions</td>
+                <td>@item.Sets</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                    <a asp-action="Details" asp-route-id="@item.Id">Details</a>
+                </td>
+            </tr>
+        }
     </tbody>
 </table>

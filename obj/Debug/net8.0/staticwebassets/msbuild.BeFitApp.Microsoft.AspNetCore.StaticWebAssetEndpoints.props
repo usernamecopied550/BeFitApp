@@ -4,13 +4,13 @@
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\BeFitApp.vb78az5s7k.bundle.scp.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-5SJUZTR/8I2KAGub8iFOpG97lgeJ6xcJOlyV9cyx9Ms="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1126"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00225SJUZTR/8I2KAGub8iFOpG97lgeJ6xcJOlyV9cyx9Ms=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 11:22:54 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1126"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00225SJUZTR/8I2KAGub8iFOpG97lgeJ6xcJOlyV9cyx9Ms=\u0022"},{"Name":"Last-Modified","Value":"Sun, 30 Nov 2025 12:15:22 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/BeFitApp/BeFitApp.vb78az5s7k.bundle.scp.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\BeFitApp.vb78az5s7k.bundle.scp.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"vb78az5s7k"},{"Name":"integrity","Value":"sha256-5SJUZTR/8I2KAGub8iFOpG97lgeJ6xcJOlyV9cyx9Ms="},{"Name":"label","Value":"_content/BeFitApp/BeFitApp.bundle.scp.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1126"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00225SJUZTR/8I2KAGub8iFOpG97lgeJ6xcJOlyV9cyx9Ms=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 11:22:54 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1126"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00225SJUZTR/8I2KAGub8iFOpG97lgeJ6xcJOlyV9cyx9Ms=\u0022"},{"Name":"Last-Modified","Value":"Sun, 30 Nov 2025 12:15:22 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/BeFitApp/css/site.c2tiyv64ts.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>

@@ -6,7 +6,6 @@ using BeFitApp.Data;
 using BeFitApp.Models;
 using Microsoft.AspNetCore.Mvc.Rendering;
 
-
 namespace BeFitApp.Controllers
 {
     public class ExercisePerformedController : Controller
@@ -32,9 +31,13 @@ namespace BeFitApp.Controllers
         // GET: ExercisePerformed/Create
         public IActionResult Create()
         {
-            ViewData["ExerciseTypeId"] = new SelectList(_context.ExerciseTypes, "Id", "Name");
-            ViewData["TrainingSessionId"] = new SelectList(_context.TrainingSessions, "Id", "Id");
-            return View();
+            var exerciseTypes = _context.ExerciseTypes.ToList();
+            var trainingSessions = _context.TrainingSessions.ToList();
+
+            ViewData["ExerciseTypeId"] = new SelectList(exerciseTypes, "Id", "Name");
+            ViewData["TrainingSessionId"] = new SelectList(trainingSessions, "Id", "StartTime");
+
+            return View(new ExercisePerformed());
         }
 
         // POST: ExercisePerformed/Create
@@ -48,6 +51,10 @@ namespace BeFitApp.Controllers
                 await _context.SaveChangesAsync();
                 return RedirectToAction(nameof(Index));
             }
+
+            ViewData["ExerciseTypeId"] = new SelectList(_context.ExerciseTypes, "Id", "Name");
+            ViewData["TrainingSessionId"] = new SelectList(_context.TrainingSessions, "Id", "StartTime");
+
             return View(model);
         }
     }

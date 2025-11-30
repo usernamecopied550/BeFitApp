@@ -1,30 +1,34 @@
-﻿@{
-    ViewBag.Title = "Training Sessions";
-}
+﻿@model IEnumerable<BeFitApp.Models.TrainingSession>
 
-<h2>Training Sessions</h2>
+<h1>Training Sessions</h1>
 
-<p>Manage your training sessions:</p>
+<p>
+    <a class="btn btn-primary" href="/TrainingSession/Create">Add Training Session</a>
+</p>
 
-<table>
+<table class="table">
     <thead>
         <tr>
-            <th>Session Name</th>
-            <th>Date</th>
-            <th>Duration</th>
+            <th>Start Time</th>
+            <th>End Time</th>
+            <th>Duration (minutes)</th>
+            <th>Actions</th>
         </tr>
     </thead>
     <tbody>
-        @* Example static data; replace with your model later *@
-        <tr>
-            <td>Morning Workout</td>
-            <td>2025-11-08</td>
-            <td>45 mins</td>
-        </tr>
-        <tr>
-            <td>Evening Cardio</td>
-            <td>2025-11-08</td>
-            <td>30 mins</td>
-        </tr>
+        @foreach (var item in Model)
+        {
+            var duration = (item.EndTime - item.StartTime).TotalMinutes;
+
+            <tr>
+                <td>@item.StartTime</td>
+                <td>@item.EndTime</td>
+                <td>@duration</td>
+                <td>
+                    <a href="/TrainingSession/Edit/@item.Id">Edit</a> |
+                    <a href="/TrainingSession/Delete/@item.Id">Delete</a>
+                </td>
+            </tr>
+        }
     </tbody>
 </table>

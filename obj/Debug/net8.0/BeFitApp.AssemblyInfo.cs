@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BeFitApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8cde5f33e929d5c208164b77c51031f567ea4bf2")]
 [assembly: System.Reflection.AssemblyProductAttribute("BeFitApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BeFitApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
